@@ -1,0 +1,16 @@
+﻿@model dynamic
+
+<button class="share-button facebook"
+        type="button"
+        onclick="shareFacebook()">
+    <span>Facebook</span>
+</button>
+
+<script>
+    function shareFacebook() {
+        const url =
+            "https://www.facebook.com/sharer/sharer.php?u=" +
+            encodeURIComponent("@ViewBag.ShareUrl");
+        popupCenter(url, "Share on Facebook", 600, 400);
+    }
+</script>

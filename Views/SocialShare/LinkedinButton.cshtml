@@ -1,0 +1,17 @@
+﻿@model dynamic
+
+
+<button class="share-button linkedin"
+        type="button"
+        onclick="shareLinkedIn()">
+    <span>LinkedIn</span>
+</button>
+
+<script>
+    function shareLinkedIn() {
+        const url =
+            "https://www.linkedin.com/sharing/share-offsite/?url=" +
+            encodeURIComponent("@ViewBag.ShareUrl");
+        popupCenter(url, "Share on LinkedIn", 600, 400);
+    }
+</script>
